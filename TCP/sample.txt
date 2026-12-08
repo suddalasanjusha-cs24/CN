@@ -1,0 +1,5 @@
+Hello! This is a TCP client-server program.
+
+The client sends the file name to the server.
+
+The server reads the requested file and sends its contents back to the client.
